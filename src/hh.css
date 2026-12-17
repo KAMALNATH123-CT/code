@@ -1,0 +1,31 @@
+.box{
+      border:1px solid black;
+      height:400px;
+      width:300px;
+      display:flex;
+      flex-direction: column;
+      justify-content: center;
+}
+div{
+    padding: 10px;
+}
+.button{
+    height: 40px;
+    width: 300px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+input{
+    height: 35px;
+    width: 250px;
+}
+.b{
+    height:35px;
+    width: 35px;
+    border-radius: 50%;
+    border:1px solid gray;
+    background-color: gray;
+    color: white;
+    
+}

@@ -1,0 +1,145 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.tracking-container {
+  width: 400px;
+  max-width: 95%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.tracking-container h2 {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+.tracking-container input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #6a9fbd;
+  border-radius: 5px;
+  background: #e9f1ff;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+.search-btn {
+  padding: 8px 15px;
+  background: #1976d2;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.order-card {
+  padding: 18px 16px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px #ccc;
+}
+
+.order-card p,
+.extra-details p {
+  font-size: 13px;
+  margin: 0 0 13px;
+}
+
+.order-card hr {
+  border: none;
+  border-top: 1px solid #bbb;
+  margin: 15px 0 18px;
+}
+
+.progress-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.progress-step {
+  width: 25%;
+  text-align: center;
+  font-size: 10px;
+  color: #555;
+  position: relative;
+}
+
+.progress-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  height: 1px;
+  width: 75%;
+  background: #ccc;
+  top: 8px;
+  left: 62%;
+  z-index: 0;
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #aaa;
+  color: white;
+  line-height: 16px;
+  margin: 0 auto 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.circle.active {
+  background: #1976d2;
+}
+
+.progress-step span {
+  white-space: nowrap;
+}
+
+.contained-btn {
+  margin-top: 15px;
+  padding: 7px 15px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.extra-details {
+  margin-top: 20px;
+  padding: 16px;
+  box-shadow: 0 2px 5px #ccc;
+  border-radius: 5px;
+}
+
+.extra-details h3 {
+  font-size: 16px;
+}
+
+.product-image {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+@media (max-width: 450px) {
+  .tracking-container {
+    width: 95%;
+  }
+
+  .progress-step {
+    font-size: 9px;
+  }
+}
